@@ -28,7 +28,6 @@ I'm studying Information Technology at Universidad Técnica de Ambato and work a
 | [odoo-traccar-logistica](https://github.com/itzsebas121/odoo-traccar-logistica) | Delivery management with GPS tracking, route planning and a driver portal. | Python, Odoo 16, Traccar |
 | [40-game](https://github.com/itzsebas121/40-game) | Cuarenta, the Ecuadorian card game, online and in real time with private rooms. | Next.js, NestJS, Socket.IO |
 | [animated-wallpapers](https://github.com/itzsebas121/animated-wallpapers) | Lightweight animated wallpapers, widgets and a dock for Windows 11. | Rust |
-| [ctt-cursos](https://github.com/itzsebas121/ctt-cursos) | Course platform with a student site, an admin panel and a REST API. | React, FastAPI, PostgreSQL |
 
 ## Tools I work with
 
